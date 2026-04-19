@@ -1,0 +1,185 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+
+}
+
+body{
+
+background-color: #ffffea;    
+}
+
+.tarjeta{
+
+max-width: 25rem;
+margin: 10px auto;
+background-color: #fefefe;
+border-radius: 58px;
+border: 2px solid black;
+position: relative;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+overflow: hidden;
+
+}
+
+
+.header{
+
+background: linear-gradient(135deg, #ff7e5f, #feb47b);
+height: 8rem;
+position: relative;
+
+
+}
+
+
+.avatar{
+    
+    border: solid 0.2rem rgb(47, 47, 242);
+    border-radius: 50%;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    position: absolute;
+    left: 50%;
+    top: 6rem;
+    font-weight: 700;
+    transform: translateX(-50%);
+    background-color: white;
+    
+
+}
+
+
+
+.contenido{
+
+padding-top: 3rem;
+text-align: center;
+margin:0 auto;
+
+
+}
+
+.contenido h1 {
+
+font-size: 1.2rem;
+padding-bottom: 1rem;
+
+}
+
+
+
+
+
+.habilidades{
+
+    padding: 5px 10px;
+    margin: 10px;
+    display: flex;
+    gap: 8px;
+    transition: all 0.3s ease;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.habilidades .habilidad1{
+
+
+background-color: lightskyblue;
+border-radius: 8px;
+border: 2px solid blue;
+color: darkblue;
+font-weight: 700;
+cursor: pointer;
+
+}
+
+.habilidades .habilidad2{
+
+background-color: lightcoral;
+border-radius: 8px;
+border: 2px solid darkgoldenrod;
+color: black;
+font-weight: 700;
+cursor: pointer;
+
+}
+
+.habilidades .habilidad3 {
+
+background-color: aquamarine;
+border-radius: 8px;
+border: 2px solid darkgreen;
+color: black;
+font-weight: 700;
+cursor: pointer;
+
+}
+
+.habilidades .habilidad4{
+
+
+background-color: #ce5307;
+border-radius: 8px;
+border: 2px solid darkred;
+cursor: pointer;
+font-weight: 700;
+
+}
+
+.habilidades button:hover {
+
+transform: translateY(-3px) scale(1.1);
+filter: brightness(1.3);
+
+}
+
+.links{
+
+display: flex;
+text-decoration: none;
+padding: 5px;
+margin: 2px;
+gap: 0.5rem;
+align-items: center;
+justify-content: center;
+
+
+}
+
+
+.links a {
+
+text-decoration: none;
+cursor: pointer;
+font-size: 0.9rem;
+font-weight: 500;
+color: blue;
+transition: 0.3s;
+
+}
+
+.links a:hover {
+
+color: rgb(13, 14, 13);
+
+}
+
+.footer {
+
+    font-size: 0.7rem;
+    color: rgba(47, 48, 48, 0.5);
+
+}
+
+.contenido .sobre-mi {
+  font-size: 0.85rem;
+  
+}
